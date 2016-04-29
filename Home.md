@@ -1,1 +1,2 @@
-Welcome to the ifttt-line wiki!
+# はじめに
+使用方法は
