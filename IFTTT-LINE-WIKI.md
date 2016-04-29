@@ -10,8 +10,7 @@ IFTTT-LINEはIFTTTとの接続に[IFTTT Maker](https://ifttt.com/channels/maker)
 ![Code](https://raw.githubusercontent.com/wiki/MypaceEngine/ifttt-line/image/line_code.png)
 1. IFTTTにログインし、[IFTTT Maker](https://ifttt.com/channels/maker)のKeyを取得してください。
 1. LINE上で　ifttt:reg:<YourKey> とメッセージを送信してください。<YourKey>はあなたのIFTTT MakerのKeyです。
-
-<a href="https://ifttt.com/view_embed_recipe/413790-ifttt2line-test" target = "_blank" class="embed_recipe embed_recipe-l_15" id= "embed_recipe-413790"><img src= 'https://ifttt.com/recipe_embed_img/413790' alt="IFTTT Recipe: IFTTT2LINE-TEST connects maker to maker" width="370px" style="max-width:100%"/></a><script async type="text/javascript" src= "//ifttt.com/assets/embed_recipe.js"></script>
+1. [このレシピ](https://ifttt.com/recipes/413790-ifttt2line-test)を使うと動作を確認できます。
 
 #LINEからIFTTTへ送信
 IFTTTの受信内容に関しては　[IFTTT Maker Receive a web request](https://ifttt.com/channels/maker/triggers/1636368624-receive-a-web-request)をご参照ください。
@@ -39,6 +38,5 @@ LINEへの送信の内容に関しては　[IFTTT Maker Make a web request](http
 | Location Message | https://ifttt-line.appspot.com/ifttt2line-location | POST | application/json |  {"to":"{{YourMID}}",<BR>"title":"{{title}}",<BR>"latitude":"{{latitude}}",<BR>"longitude":"{{longitude}}"}  |  {{YourMID}}:あなたのLINEのMID<BR>{{title}}:位置名称<BR>{{latitude}}:緯度<BR>{{longitude}}:経度 |
 | Sticker Message | https://ifttt-line.appspot.com/ifttt2line-sticker | POST | application/json | {"to":"{{YourMID}}",<BR>"ContentUrl":"{{contentUrl}}"}  |  {{YourMID}}:あなたのLINEのMID<BR>{{contentUrl}}:LINE STOREのスタンプのURL<BR>例：https://sdl-stickershop.line.naver.jp/products/0/0/100/4/android/stickers/265.png |
 | Sticker Message | https://ifttt-line.appspot.com/ifttt2line-sticker | POST | application/json | {"to":"{{YourMID}}",<BR>"STKVER":"{{STKVER}}",<BR>"STKPKGID":"{{STKPKGID}}",<BR>"STKID":"{{STKID}}"}  |  {{YourMID}}:あなたのLINEのMID<BR>{{STKVER}}:Stickerのヴァージョン,{{STKPKGID}}:StickerのパッケージID<BR>{{STKID}}:StickerのID|
-
 
 
