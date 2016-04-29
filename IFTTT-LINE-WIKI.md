@@ -11,6 +11,8 @@ IFTTT-LINEはIFTTTとの接続に[IFTTT Maker](https://ifttt.com/channels/maker)
 1. IFTTTにログインし、[IFTTT Maker](https://ifttt.com/channels/maker)のKeyを取得してください。
 1. LINE上で　ifttt:reg:<YourKey> とメッセージを送信してください。<YourKey>はあなたのIFTTT MakerのKeyです。
 
+<a href="https://ifttt.com/view_embed_recipe/413790-ifttt2line-test" target = "_blank" class="embed_recipe embed_recipe-l_15" id= "embed_recipe-413790"><img src= 'https://ifttt.com/recipe_embed_img/413790' alt="IFTTT Recipe: IFTTT2LINE-TEST connects maker to maker" width="370px" style="max-width:100%"/></a><script async type="text/javascript" src= "//ifttt.com/assets/embed_recipe.js"></script>
+
 #LINEからIFTTTへ送信
 IFTTTの受信内容に関しては　[IFTTT Maker Receive a web request](https://ifttt.com/channels/maker/triggers/1636368624-receive-a-web-request)をご参照ください。
 
