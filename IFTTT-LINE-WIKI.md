@@ -12,7 +12,7 @@ IFTTT2LINEはベータ期間中です。
 1. LINEで友達追加でQRコードの読み込みを行って、IFTTT2LINEを友達に追加してください。
 ![Code](https://raw.githubusercontent.com/wiki/MypaceEngine/ifttt-line/image/line_code.png)
 1. IFTTTにログインし、[IFTTT Maker](https://ifttt.com/channels/maker)のKeyを取得してください。
-1. LINE上で　ifttt:reg:<YourKey> とメッセージを送信してください。<YourKey>はあなたのIFTTT MakerのKeyです。
+1. LINE上で　ifttt:reg:{{YourKey}} とメッセージを送信してください。{{YourKey}}はあなたのIFTTT MakerのKeyです。
 1. [このレシピ](https://ifttt.com/recipes/413790-ifttt2line-test)を使うと動作を確認できます。
 
 #LINEからIFTTTへ送信
