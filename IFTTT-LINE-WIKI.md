@@ -5,6 +5,9 @@
 IFTTTはあなたのスマートフォンのLINEとIFTTTをつなぎます。IFTTTのたくさんのChannelとつながることにより、LINE使い勝手が広がります。
 IFTTT-LINEはIFTTTとの接続に[IFTTT Maker](https://ifttt.com/channels/maker)および[LINE BOT API](https://developers.line.me/bot-api/api-reference#sending_message)を使用しています。
 
+IFTTT2LINEはベータ期間中です。
+問題点などはtwitterID : MypaceEngine にお問い合わせください。
+
 #使用開始方法
 1. LINEで友達追加でQRコードの読み込みを行って、IFTTT2LINEを友達に追加してください。
 ![Code](https://raw.githubusercontent.com/wiki/MypaceEngine/ifttt-line/image/line_code.png)
