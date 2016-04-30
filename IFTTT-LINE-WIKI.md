@@ -25,7 +25,7 @@ IFTTTの受信内容に関しては　[IFTTT Maker Receive a web request](https:
 | Video Message |  LINE-Video | Value1:送信者名 <br> Value2:LINEでの入力時の時刻 <br> Value3:動画ファイルのURL |
 | Audio Message |  LINE-AUDIO | Value1:送信者名 <br> Value2:LINEでの入力時の時刻 <br> Value3:音声ファイルのURL |
 | Location Message |  LINE-LOCATION | Value1:送信者名 <br> Value2:LINEでの入力時の時刻 <br> Value3:Google MapのURL <br>例：https://maps.google.com/?z=18&q=37.78308,-122.417236667 |
-| Sticker Message |  LINE-STICKER | Value1:送信者名 <br> Value2:LINEでの入力時の時刻 <br> Value3:Google MapのURL <br>例：https://sdl-stickershop.line.naver.jp/products/0/0/100/4/android/stickers/265.png |
+| Sticker Message |  LINE-STICKER | Value1:送信者名 <br> Value2:LINEでの入力時の時刻 <br> Value3:LINE StoreのStickerのURL <br>例：https://sdl-stickershop.line.naver.jp/products/0/0/100/4/android/stickers/265.png |
 
 #IFTTTからLINEへ送信
 LINEへの送信の内容に関しては　[IFTTT Maker Make a web request](https://ifttt.com/channels/maker/actions/1600703425-make-a-web-request)をご参照ください。
