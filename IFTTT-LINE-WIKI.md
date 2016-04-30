@@ -21,9 +21,9 @@ IFTTTの受信内容に関しては　[IFTTT Maker Receive a web request](https:
 | 種別 | MakerのEvent Name | リクエスト情報 |
 |------|:-----------------:|:-------------|
 | Text Message |  LINE-TEXT | Value1:送信者名 <br> Value2:LINEでの入力時の時刻 <br> Value3:メッセージ |
-| Image Message | LINE-IMAGE | Value1:送信者名 <br> Value2:LINEでの入力時の時刻 <br> Value3:画像ファイルのURL <br> Google App Engineで24時間保持されます。|
-| Video Message |  LINE-Video | Value1:送信者名 <br> Value2:LINEでの入力時の時刻 <br> Value3:動画ファイルのURL <br> Google App Engineで24時間保持されます。|
-| Audio Message |  LINE-AUDIO | Value1:送信者名 <br> Value2:LINEでの入力時の時刻 <br> Value3:音声ファイルのURL <br> Google App Engineで24時間保持されます。|
+| Image Message | LINE-IMAGE | Value1:送信者名 <br> Value2:LINEでの入力時の時刻 <br> Value3:画像ファイルのURL |
+| Video Message |  LINE-Video | Value1:送信者名 <br> Value2:LINEでの入力時の時刻 <br> Value3:動画ファイルのURL |
+| Audio Message |  LINE-AUDIO | Value1:送信者名 <br> Value2:LINEでの入力時の時刻 <br> Value3:音声ファイルのURL |
 | Location Message |  LINE-LOCATION | Value1:送信者名 <br> Value2:LINEでの入力時の時刻 <br> Value3:Google MapのURL <br>例：https://maps.google.com/?z=18&q=37.78308,-122.417236667 |
 | Sticker Message |  LINE-STICKER | Value1:送信者名 <br> Value2:LINEでの入力時の時刻 <br> Value3:Google MapのURL <br>例：https://sdl-stickershop.line.naver.jp/products/0/0/100/4/android/stickers/265.png |
 
