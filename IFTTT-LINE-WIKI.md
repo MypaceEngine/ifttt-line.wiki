@@ -2,6 +2,11 @@
 
 ![Title](https://raw.githubusercontent.com/wiki/MypaceEngine/ifttt-line/image/title.png)
 
+注意<BR>
+IFTTTとLINEとの連携機能は公式にサポートされました。
+https://ifttt.com/line
+<BR>今後はこちらをお使いください。
+
 IFTTT2LINEはあなたのスマートフォンのLINEとIFTTTをつなぎます。IFTTTのたくさんのChannelと連携させることにより、LINEのできることの幅が広がります。<br>
 IFTTT-LINEはIFTTTとの接続に[IFTTT Maker](https://ifttt.com/channels/maker)および[LINE BOT API](https://developers.line.me/bot-api/api-reference#sending_message)を使用しています。
 
